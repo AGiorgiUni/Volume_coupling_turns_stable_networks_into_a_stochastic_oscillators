@@ -25,7 +25,7 @@ g++ -O3 -std=c++17 <simulation>.cpp -o <simulation>
 ./<simulation>
 ```
 
-Replace `<simulation>` with the name of the file you want to run.
+Replace `<simulation>` with the name of the file you want to run. Otherwise, replace the name of the file in the Makefile.
 
 ### Controlling the level of stochasticity
 
