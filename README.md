@@ -45,8 +45,6 @@ The level of stochasticity is set by the **total volume** of the system. Change 
 
 3. Run all cells to reproduce the corresponding figure.
 
-Typical Python dependencies are `numpy`, `scipy`, `matplotlib` and `jupyter`.
-
 ## Citation
 
 If you use this code, please cite:
